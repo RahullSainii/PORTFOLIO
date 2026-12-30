@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F2F0E9"/>
+  <!-- Minimalist Bauhaus 4x4 chess geometry -->
+  <g transform="translate(320 170)">
+    <rect width="560" height="560" fill="#FFFFFF" stroke="#141413" stroke-width="2"/>
+    <rect x="0" y="0" width="140" height="140" fill="#141413"/>
+    <rect x="280" y="0" width="140" height="140" fill="#141413"/>
+    <rect x="140" y="140" width="140" height="140" fill="#141413"/>
+    <rect x="420" y="140" width="140" height="140" fill="#141413"/>
+    <rect x="0" y="280" width="140" height="140" fill="#141413"/>
+    <rect x="280" y="280" width="140" height="140" fill="#141413"/>
+    <rect x="140" y="420" width="140" height="140" fill="#141413"/>
+    <rect x="420" y="420" width="140" height="140" fill="#141413"/>
+
+    <!-- Minimal geometric king marker -->
+    <circle cx="350" cy="210" r="38" fill="#141413" stroke="#F6F5F0" stroke-width="3"/>
+    <line x1="350" y1="184" x2="350" y2="236" stroke="#F6F5F0" stroke-width="3"/>
+    <line x1="324" y1="210" x2="376" y2="210" stroke="#F6F5F0" stroke-width="3"/>
+
+    <!-- Diagonal strategic path -->
+    <line x1="70" y1="490" x2="350" y2="210" stroke="#F6F5F0" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+    <circle cx="210" cy="350" r="24" fill="#F6F5F0" stroke="#141413" stroke-width="3"/>
+  </g>
+
+  <text x="84" y="96" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B6963" letter-spacing="2.4">STRATEGY &amp; RECOGNITION</text>
+  <text x="1116" y="96" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#141413" letter-spacing="2">CAPTAIN · GOLD</text>
+  <text x="84" y="832" font-family="Georgia, serif" font-size="30" fill="#141413" font-style="italic">District Chess Gold Medalist</text>
+  <text x="1116" y="830" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B6963" letter-spacing="1.8">300+ LEETCODE</text>
+</svg>

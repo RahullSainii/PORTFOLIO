@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F5F3EC"/>
+  <text x="84" y="96" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B6963" letter-spacing="2.4">ARCHITECTURE PLATE · HYBRID RAG PIPELINE</text>
+  <line x1="84" y1="118" x2="1116" y2="118" stroke="#D3CEC2" stroke-width="1.5"/>
+
+  <!-- Connectors -->
+  <path d="M 272 450 C 330 450, 330 300, 396 300" fill="none" stroke="#141413" stroke-width="2"/>
+  <path d="M 272 450 C 330 450, 330 600, 396 600" fill="none" stroke="#141413" stroke-width="2"/>
+  <path d="M 604 300 C 668 300, 668 450, 724 450" fill="none" stroke="#141413" stroke-width="2"/>
+  <path d="M 604 600 C 668 600, 668 450, 724 450" fill="none" stroke="#141413" stroke-width="2"/>
+  <line x1="904" y1="450" x2="964" y2="450" stroke="#141413" stroke-width="2"/>
+
+  <!-- Node: Query -->
+  <circle cx="182" cy="450" r="90" fill="#FFFFFF" stroke="#141413" stroke-width="2"/>
+  <text x="182" y="442" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B6963" letter-spacing="1.6">INPUT</text>
+  <text x="182" y="472" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#141413">Query</text>
+
+  <!-- Branch A: BM25 -->
+  <rect x="396" y="230" width="208" height="140" fill="#FFFFFF" stroke="#141413" stroke-width="1.8"/>
+  <text x="424" y="268" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B6963" letter-spacing="1.6">LEXICAL</text>
+  <text x="424" y="316" font-family="Georgia, serif" font-size="36" fill="#141413">BM25</text>
+  <text x="424" y="346" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B6963">Exact Sections</text>
+
+  <!-- Branch B: Qdrant -->
+  <rect x="396" y="530" width="208" height="140" fill="#FFFFFF" stroke="#141413" stroke-width="1.8"/>
+  <text x="424" y="568" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B6963" letter-spacing="1.6">SEMANTIC</text>
+  <text x="424" y="616" font-family="Georgia, serif" font-size="36" fill="#141413">Qdrant</text>
+  <text x="424" y="646" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B6963">Dense Vectors</text>
+
+  <!-- Merge: Reranker -->
+  <rect x="724" y="366" width="180" height="168" fill="#141413"/>
+  <text x="814" y="424" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#9E9B92" letter-spacing="1.6">RERANK</text>
+  <text x="814" y="464" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F6F5F0">Cross-</text>
+  <text x="814" y="496" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F6F5F0">Encoder</text>
+
+  <!-- Output: Cited answer -->
+  <rect x="964" y="350" width="152" height="200" fill="#ECE8DE" stroke="#141413" stroke-width="2"/>
+  <text x="1040" y="428" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6B6963" letter-spacing="1.4">GROQ</text>
+  <text x="1040" y="466" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#141413">Cited</text>
+  <text x="1040" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#141413">Output</text>
+
+  <!-- Bottom ledger -->
+  <line x1="84" y1="782" x2="1116" y2="782" stroke="#D3CEC2" stroke-width="1.5"/>
+  <text x="84" y="818" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B6963" letter-spacing="1.8">35+ STATUTE PDFS  ·  POSTGRESQL  ·  QDRANT CLOUD  ·  DOCKER COMPOSE</text>
+  <text x="1116" y="818" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#141413" letter-spacing="1.8">FIG. A1</text>
+</svg>

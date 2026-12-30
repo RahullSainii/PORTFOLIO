@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#ECEAE2"/>
+  <text x="84" y="96" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B6963" letter-spacing="2.4">SYSTEM STACK · LOW-LATENCY API TOPOLOGY</text>
+  <line x1="84" y1="118" x2="1116" y2="118" stroke="#CFCAC0" stroke-width="1.5"/>
+
+  <!-- Stacked isometric architectural plates -->
+  <!-- Bottom: PostgreSQL -->
+  <g transform="translate(600 660)">
+    <polygon points="0,-78 340,0 0,78 -340,0" fill="#141413" stroke="#141413" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#F6F5F0" letter-spacing="3">POSTGRESQL · RELATIONAL</text>
+  </g>
+  <!-- Layer 2: Redis Cache -->
+  <g transform="translate(600 540)">
+    <polygon points="0,-78 340,0 0,78 -340,0" fill="#2A2A27" fill-opacity="0.88" stroke="#141413" stroke-width="1.5"/>
+    <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#F6F5F0" letter-spacing="3">REDIS CACHE · ~25% LOWER LATENCY</text>
+  </g>
+  <!-- Layer 3: FastAPI / Flask -->
+  <g transform="translate(600 420)">
+    <polygon points="0,-78 340,0 0,78 -340,0" fill="#E3DFD3" fill-opacity="0.92" stroke="#141413" stroke-width="1.5"/>
+    <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#141413" letter-spacing="3">FASTAPI &amp; FLASK · REST APIS</text>
+  </g>
+  <!-- Top: React / TypeScript -->
+  <g transform="translate(600 300)">
+    <polygon points="0,-78 340,0 0,78 -340,0" fill="#FFFFFF" fill-opacity="0.96" stroke="#141413" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#141413" letter-spacing="3">REACT · TYPESCRIPT · CLIENT</text>
+  </g>
+
+  <!-- Vertical axis anchors -->
+  <line x1="260" y1="300" x2="260" y2="660" stroke="#141413" stroke-width="1" stroke-dasharray="4 6" opacity="0.45"/>
+  <line x1="940" y1="300" x2="940" y2="660" stroke="#141413" stroke-width="1" stroke-dasharray="4 6" opacity="0.45"/>
+
+  <line x1="84" y1="802" x2="1116" y2="802" stroke="#CFCAC0" stroke-width="1.5"/>
+  <text x="84" y="838" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B6963" letter-spacing="1.8">BLUESTOCK FINTECH  ·  NYAYAAI  ·  AMAZON RECSYS</text>
+  <text x="1116" y="838" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#141413" letter-spacing="1.8">FIG. A2</text>
+</svg>

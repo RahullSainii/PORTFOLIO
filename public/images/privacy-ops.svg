@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#141413"/>
+  <g stroke="#262623" stroke-width="1">
+    <line x1="150" y1="0" x2="150" y2="900"/><line x1="300" y1="0" x2="300" y2="900"/>
+    <line x1="450" y1="0" x2="450" y2="900"/><line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="750" y1="0" x2="750" y2="900"/><line x1="900" y1="0" x2="900" y2="900"/>
+    <line x1="1050" y1="0" x2="1050" y2="900"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/><line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/><line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+  </g>
+
+  <rect x="200" y="130" width="800" height="640" fill="none" stroke="#3D3C38" stroke-width="1.5"/>
+  <rect x="275" y="190" width="650" height="520" fill="none" stroke="#5A5852" stroke-width="1.5"/>
+  <rect x="350" y="250" width="500" height="400" fill="none" stroke="#85827A" stroke-width="1.5"/>
+  <rect x="405" y="302" width="390" height="296" fill="#1C1C1A" stroke="#F6F5F0" stroke-width="2"/>
+
+  <circle cx="405" cy="302" r="5" fill="#F6F5F0"/>
+  <circle cx="795" cy="302" r="5" fill="#F6F5F0"/>
+  <circle cx="405" cy="598" r="5" fill="#F6F5F0"/>
+  <circle cx="795" cy="598" r="5" fill="#F6F5F0"/>
+
+  <text x="600" y="378" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#A5A299" letter-spacing="2.4">META PYTORCH OPENENV FINALIST</text>
+  <text x="600" y="438" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#F6F5F0" letter-spacing="-1">Privacy-Ops</text>
+  <line x1="480" y1="468" x2="720" y2="468" stroke="#5A5852" stroke-width="1"/>
+  <text x="600" y="518" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#F6F5F0">0.9597</text>
+  <text x="600" y="550" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#9E9B92" letter-spacing="2">AVG BASELINE · EASY 0.98 · MED 0.999 · HARD 0.92</text>
+
+  <text x="68" y="88" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8C8981" letter-spacing="2.2">FIG 04 · AI AGENT BENCHMARK</text>
+  <text x="1132" y="88" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#F6F5F0" letter-spacing="2">TOP 800 / 31,000+</text>
+  <text x="68" y="828" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#7D7A72" letter-spacing="2">RESET · STEP · STATE · DELTA GRADER</text>
+  <text x="1132" y="828" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#7D7A72" letter-spacing="2">PRIVACY-OPS-OPENENV</text>
+</svg>
